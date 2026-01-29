@@ -1,1 +1,55 @@
 
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<style>
+    .container {
+        display: grid;
+        background-color: grey; 
+        width: 500px; 
+        height: 500px;
+        
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 1fr;
+
+        grid-template-areas: "header content footer";
+    }
+    .header {
+        grid-area: header;
+        width: 100px; 
+        height: 100px;
+        background-color: blue;
+    }
+    .content {
+        grid-area: content;
+        display: flex;
+        width: 100px; 
+        height: 100px;
+        background-color: white;
+    }
+    .footer {
+        grid-area: footer;
+        width: 100px; 
+        height: 100px;
+        background-color: red;
+    }
+
+</style>
+<meta charset="UTF-8">
+<title>Базовая разметка HTML</title>
+</head>
+<body>
+
+    <div class="container" >
+        <div class="header">
+            хедер
+        </div>
+        <div class="content"> 
+            контент
+        </div>
+        <div class="footer">
+            футер
+        </div>
+    </div>
+</body>
+</html>
